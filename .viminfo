@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1772360155,,"wq!"
+|2,0,1772360255,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,14 +25,22 @@
 # Registers:
 
 # File marks:
-'0  1  31  ~/.git/COMMIT_EDITMSG
-|4,48,1,31,1772360155,"~/.git/COMMIT_EDITMSG"
-'1  1  38  ~/file1
-|4,49,1,38,1772359622,"~/file1"
+'0  1  0  ~/.git/COMMIT_EDITMSG
+|4,48,1,0,1772360255,"~/.git/COMMIT_EDITMSG"
+'1  1  31  ~/.git/COMMIT_EDITMSG
+|4,49,1,31,1772360155,"~/.git/COMMIT_EDITMSG"
+'2  1  38  ~/file1
+|4,50,1,38,1772359622,"~/file1"
 
 # Jumplist (newest first):
+-'  1  0  ~/.git/COMMIT_EDITMSG
+|4,39,1,0,1772360255,"~/.git/COMMIT_EDITMSG"
 -'  1  31  ~/.git/COMMIT_EDITMSG
 |4,39,1,31,1772360155,"~/.git/COMMIT_EDITMSG"
+-'  1  38  ~/file1
+|4,39,1,38,1772359622,"~/file1"
+-'  1  38  ~/file1
+|4,39,1,38,1772359622,"~/file1"
 -'  1  38  ~/file1
 |4,39,1,38,1772359622,"~/file1"
 -'  1  38  ~/file1
@@ -41,9 +49,9 @@
 # History of marks within files (newest to oldest):
 
 > ~/.git/COMMIT_EDITMSG
-	*	1772360149	0
-	"	1	31
-	^	1	32
+	*	1772360249	0
+	"	1	0
+	^	1	0
 	.	1	31
 	+	1	31
 
